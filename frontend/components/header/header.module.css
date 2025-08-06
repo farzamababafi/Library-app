@@ -1,0 +1,31 @@
+.container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem;
+  & h1 {
+    font-size: 2rem;
+  }
+}
+.form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  gap: 1rem;
+  & button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    background-color: var(--background);
+    padding: 0.5rem;
+    border-radius: 10px;
+    color: var(--color-green-50);
+  }
+}
+.form input {
+  background-color: var(--background);
+  padding: 1rem;
+}

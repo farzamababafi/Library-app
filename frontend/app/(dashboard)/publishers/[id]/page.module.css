@@ -1,0 +1,43 @@
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.imgContainer {
+  position: relative; /* needed if using Image fill */
+  width: 20rem;
+  height: 14rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--background);
+  border-radius: var(--radius);
+  overflow: hidden; /* for rounded corners */
+  & img {
+    border-radius: var(--radius);
+    object-fit: cover;
+  }
+}
+.container h1 {
+  font-size: 1.5rem;
+  margin: 1rem;
+}
+.bookListContainer {
+  width: 100%;
+  padding: 2rem;
+}
+.bookListContainer ul {
+  padding: 1rem;
+  & li {
+    margin-left: 1rem;
+    list-style-type: circle;
+  }
+}
+.detailContainer {
+  & p {
+    margin: 1rem;
+    margin-left: 2rem;
+  }
+}

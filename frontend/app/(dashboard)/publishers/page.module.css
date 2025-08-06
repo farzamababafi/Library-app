@@ -1,0 +1,14 @@
+.container {
+  width: 100%;
+  min-height: 85vh;
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, max-content));
+  border-radius: var(--borde);
+  padding: 1rem;
+}
+@media (width<700px) {
+  .container {
+    justify-content: center;
+  }
+}

@@ -1,0 +1,20 @@
+.container {
+  width: 100%;
+  display: flex;
+  background-color: var(--secondery-background);
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+.dataContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  background-color: var(--secondery-background);
+}
+.sidebartrriger {
+  background-color: var(--background);
+  cursor: pointer;
+  margin-top: 10px;
+}

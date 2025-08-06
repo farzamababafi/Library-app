@@ -1,0 +1,22 @@
+.btnContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem;
+  & > button {
+    padding: 1.2rem 4rem;
+    cursor: pointer;
+    background-color: var(--background);
+    color: var(--color-red-50);
+  }
+  & > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    & button {
+      cursor: pointer;
+    }
+  }
+}

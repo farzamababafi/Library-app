@@ -1,0 +1,323 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="477pt" height="562pt" viewBox="0.00 0.00 476.63 562.40">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 558.4)">
+<title>model_graph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-558.4 472.63,-558.4 472.63,4 -4,4"/>
+<!-- api_models_Publisher -->
+<g id="node1" class="node">
+<title>api_models_Publisher</title>
+<polygon fill="white" stroke="none" points="8,-4 8,-150.4 142.41,-150.4 142.41,-4 8,-4"/>
+<polygon fill="#1b563f" stroke="none" points="9,-127.4 9,-149.4 141.41,-149.4 141.41,-127.4 9,-127.4"/>
+<text text-anchor="start" x="40.65" y="-136.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="48.65" y="-136.4" font-family="Roboto" font-weight="bold" font-size="10.00" fill="white">    Publisher    </text>
+<text text-anchor="start" x="11" y="-119.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="19" y="-119.2" font-family="Roboto" font-weight="bold" font-size="8.00">id</text>
+<text text-anchor="start" x="25.67" y="-119.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="74.98" y="-119.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="82.98" y="-119.2" font-family="Roboto" font-weight="bold" font-size="8.00">UUIDField</text>
+<text text-anchor="start" x="120.76" y="-119.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="11" y="-105.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="19" y="-105.6" font-family="Roboto" font-size="8.00">address</text>
+<text text-anchor="start" x="42.99" y="-105.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="74.98" y="-105.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="82.98" y="-105.6" font-family="Roboto" font-size="8.00">CharField</text>
+<text text-anchor="start" x="114.98" y="-105.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="11" y="-92" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="19" y="-92" font-family="Roboto" font-size="8.00" fill="#7b7b7b">created_at</text>
+<text text-anchor="start" x="51.86" y="-92" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="74.98" y="-92" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="82.98" y="-92" font-family="Roboto" font-size="8.00" fill="#7b7b7b">DateField</text>
+<text text-anchor="start" x="114.53" y="-92" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="11" y="-78.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="19" y="-78.4" font-family="Roboto" font-size="8.00">email</text>
+<text text-anchor="start" x="36.77" y="-78.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="74.98" y="-78.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="82.98" y="-78.4" font-family="Roboto" font-size="8.00">EmailField</text>
+<text text-anchor="start" x="118.53" y="-78.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="11" y="-64.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="19" y="-64.8" font-family="Roboto" font-size="8.00">founded_year</text>
+<text text-anchor="start" x="62.98" y="-64.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="74.98" y="-64.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="82.98" y="-64.8" font-family="Roboto" font-size="8.00">DateField</text>
+<text text-anchor="start" x="114.53" y="-64.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="11" y="-51.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="19" y="-51.2" font-family="Roboto" font-size="8.00">name</text>
+<text text-anchor="start" x="36.32" y="-51.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="74.98" y="-51.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="82.98" y="-51.2" font-family="Roboto" font-size="8.00">CharField</text>
+<text text-anchor="start" x="114.98" y="-51.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="11" y="-37.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="19" y="-37.6" font-family="Roboto" font-size="8.00">phone</text>
+<text text-anchor="start" x="38.55" y="-37.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="74.98" y="-37.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="82.98" y="-37.6" font-family="Roboto" font-size="8.00">CharField</text>
+<text text-anchor="start" x="114.98" y="-37.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="11" y="-24" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="19" y="-24" font-family="Roboto" font-size="8.00" fill="#7b7b7b">updated_at</text>
+<text text-anchor="start" x="54.1" y="-24" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="74.98" y="-24" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="82.98" y="-24" font-family="Roboto" font-size="8.00" fill="#7b7b7b">DateTimeField</text>
+<text text-anchor="start" x="131.41" y="-24" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="11" y="-10.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="19" y="-10.4" font-family="Roboto" font-size="8.00">website</text>
+<text text-anchor="start" x="43.44" y="-10.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="74.98" y="-10.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="82.98" y="-10.4" font-family="Roboto" font-size="8.00">URLField</text>
+<text text-anchor="start" x="115.43" y="-10.4" font-family="Roboto" font-size="8.00">    </text>
+<polygon fill="none" stroke="black" points="8,-4 8,-150.4 142.41,-150.4 142.41,-4 8,-4"/>
+</g>
+<!-- api_models_Author -->
+<g id="node2" class="node">
+<title>api_models_Author</title>
+<polygon fill="white" stroke="none" points="176.44,-24.4 176.44,-130 301.97,-130 301.97,-24.4 176.44,-24.4"/>
+<polygon fill="#1b563f" stroke="none" points="177.44,-107 177.44,-129 300.97,-129 300.97,-107 177.44,-107"/>
+<text text-anchor="start" x="209.65" y="-116" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="217.65" y="-116" font-family="Roboto" font-weight="bold" font-size="10.00" fill="white">    Author    </text>
+<text text-anchor="start" x="179.44" y="-98.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="187.44" y="-98.8" font-family="Roboto" font-weight="bold" font-size="8.00">id</text>
+<text text-anchor="start" x="194.11" y="-98.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="234.54" y="-98.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="242.54" y="-98.8" font-family="Roboto" font-weight="bold" font-size="8.00">UUIDField</text>
+<text text-anchor="start" x="280.32" y="-98.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="179.44" y="-85.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="187.44" y="-85.2" font-family="Roboto" font-size="8.00" fill="#7b7b7b">created_at</text>
+<text text-anchor="start" x="220.3" y="-85.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="234.54" y="-85.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="242.54" y="-85.2" font-family="Roboto" font-size="8.00" fill="#7b7b7b">DateField</text>
+<text text-anchor="start" x="274.09" y="-85.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="179.44" y="-71.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="187.44" y="-71.6" font-family="Roboto" font-size="8.00">first_name</text>
+<text text-anchor="start" x="221.65" y="-71.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="234.54" y="-71.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="242.54" y="-71.6" font-family="Roboto" font-size="8.00">CharField</text>
+<text text-anchor="start" x="274.54" y="-71.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="179.44" y="-58" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="187.44" y="-58" font-family="Roboto" font-size="8.00" fill="#7b7b7b">image</text>
+<text text-anchor="start" x="206.99" y="-58" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="234.54" y="-58" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="242.54" y="-58" font-family="Roboto" font-size="8.00" fill="#7b7b7b">ImageField</text>
+<text text-anchor="start" x="278.97" y="-58" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="179.44" y="-44.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="187.44" y="-44.4" font-family="Roboto" font-size="8.00">last_name</text>
+<text text-anchor="start" x="219.88" y="-44.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="234.54" y="-44.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="242.54" y="-44.4" font-family="Roboto" font-size="8.00">CharField</text>
+<text text-anchor="start" x="274.54" y="-44.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="179.44" y="-30.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="187.44" y="-30.8" font-family="Roboto" font-size="8.00" fill="#7b7b7b">updated_at</text>
+<text text-anchor="start" x="222.54" y="-30.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="234.54" y="-30.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="242.54" y="-30.8" font-family="Roboto" font-size="8.00" fill="#7b7b7b">DateTimeField</text>
+<text text-anchor="start" x="290.97" y="-30.8" font-family="Roboto" font-size="8.00">    </text>
+<polygon fill="none" stroke="black" points="176.44,-24.4 176.44,-130 301.97,-130 301.97,-24.4 176.44,-24.4"/>
+</g>
+<!-- api_models_Book -->
+<g id="node3" class="node">
+<title>api_models_Book</title>
+<polygon fill="white" stroke="none" points="136.22,-204 136.22,-418.4 278.19,-418.4 278.19,-204 136.22,-204"/>
+<polygon fill="#1b563f" stroke="none" points="137.22,-395.4 137.22,-417.4 277.19,-417.4 277.19,-395.4 137.22,-395.4"/>
+<text text-anchor="start" x="182.09" y="-404.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="190.09" y="-404.4" font-family="Roboto" font-weight="bold" font-size="10.00" fill="white">    Book    </text>
+<text text-anchor="start" x="139.22" y="-387.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="147.22" y="-387.2" font-family="Roboto" font-weight="bold" font-size="8.00">id</text>
+<text text-anchor="start" x="153.89" y="-387.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="194.31" y="-387.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="202.31" y="-387.2" font-family="Roboto" font-weight="bold" font-size="8.00">UUIDField</text>
+<text text-anchor="start" x="240.09" y="-387.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="139.22" y="-373.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="147.22" y="-373.6" font-family="Roboto" font-weight="bold" font-size="8.00">author</text>
+<text text-anchor="start" x="170.33" y="-373.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="194.31" y="-373.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="202.31" y="-373.6" font-family="Roboto" font-weight="bold" font-size="8.00">ForeignKey (id)</text>
+<text text-anchor="start" x="256.75" y="-373.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="139.22" y="-360" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="147.22" y="-360" font-family="Roboto" font-weight="bold" font-size="8.00">publisher</text>
+<text text-anchor="start" x="179.67" y="-360" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="194.31" y="-360" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="202.31" y="-360" font-family="Roboto" font-weight="bold" font-size="8.00">ForeignKey (id)</text>
+<text text-anchor="start" x="256.75" y="-360" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="139.22" y="-346.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="147.22" y="-346.4" font-family="Roboto" font-size="8.00">category</text>
+<text text-anchor="start" x="174.76" y="-346.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="194.31" y="-346.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="202.31" y="-346.4" font-family="Roboto" font-size="8.00">CharField</text>
+<text text-anchor="start" x="234.31" y="-346.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="139.22" y="-332.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="147.22" y="-332.8" font-family="Roboto" font-size="8.00" fill="#7b7b7b">created_at</text>
+<text text-anchor="start" x="180.08" y="-332.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="194.31" y="-332.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="202.31" y="-332.8" font-family="Roboto" font-size="8.00" fill="#7b7b7b">DateField</text>
+<text text-anchor="start" x="233.86" y="-332.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="139.22" y="-319.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="147.22" y="-319.2" font-family="Roboto" font-size="8.00">edition</text>
+<text text-anchor="start" x="169.44" y="-319.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="194.31" y="-319.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="202.31" y="-319.2" font-family="Roboto" font-size="8.00">PositiveIntegerField</text>
+<text text-anchor="start" x="267.19" y="-319.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="139.22" y="-305.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="147.22" y="-305.6" font-family="Roboto" font-size="8.00" fill="#7b7b7b">image</text>
+<text text-anchor="start" x="166.76" y="-305.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="194.31" y="-305.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="202.31" y="-305.6" font-family="Roboto" font-size="8.00" fill="#7b7b7b">ImageField</text>
+<text text-anchor="start" x="238.75" y="-305.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="139.22" y="-292" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="147.22" y="-292" font-family="Roboto" font-size="8.00">language</text>
+<text text-anchor="start" x="176.09" y="-292" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="194.31" y="-292" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="202.31" y="-292" font-family="Roboto" font-size="8.00">CharField</text>
+<text text-anchor="start" x="234.31" y="-292" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="139.22" y="-278.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="147.22" y="-278.4" font-family="Roboto" font-size="8.00">pages</text>
+<text text-anchor="start" x="165.43" y="-278.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="194.31" y="-278.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="202.31" y="-278.4" font-family="Roboto" font-size="8.00">PositiveIntegerField</text>
+<text text-anchor="start" x="267.19" y="-278.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="139.22" y="-264.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="147.22" y="-264.8" font-family="Roboto" font-size="8.00">price</text>
+<text text-anchor="start" x="163.21" y="-264.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="194.31" y="-264.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="202.31" y="-264.8" font-family="Roboto" font-size="8.00">DecimalField</text>
+<text text-anchor="start" x="245.86" y="-264.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="139.22" y="-251.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="147.22" y="-251.2" font-family="Roboto" font-size="8.00">stock</text>
+<text text-anchor="start" x="164.1" y="-251.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="194.31" y="-251.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="202.31" y="-251.2" font-family="Roboto" font-size="8.00">PositiveIntegerField</text>
+<text text-anchor="start" x="267.19" y="-251.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="139.22" y="-237.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="147.22" y="-237.6" font-family="Roboto" font-size="8.00">summary</text>
+<text text-anchor="start" x="176.99" y="-237.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="194.31" y="-237.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="202.31" y="-237.6" font-family="Roboto" font-size="8.00">TextField</text>
+<text text-anchor="start" x="233.42" y="-237.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="139.22" y="-224" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="147.22" y="-224" font-family="Roboto" font-size="8.00">title</text>
+<text text-anchor="start" x="159.66" y="-224" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="194.31" y="-224" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="202.31" y="-224" font-family="Roboto" font-size="8.00">CharField</text>
+<text text-anchor="start" x="234.31" y="-224" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="139.22" y="-210.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="147.22" y="-210.4" font-family="Roboto" font-size="8.00" fill="#7b7b7b">updated_at</text>
+<text text-anchor="start" x="182.31" y="-210.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="194.31" y="-210.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="202.31" y="-210.4" font-family="Roboto" font-size="8.00" fill="#7b7b7b">DateTimeField</text>
+<text text-anchor="start" x="250.74" y="-210.4" font-family="Roboto" font-size="8.00">    </text>
+<polygon fill="none" stroke="black" points="136.22,-204 136.22,-418.4 278.19,-418.4 278.19,-204 136.22,-204"/>
+</g>
+<!-- api_models_Book&#45;&gt;api_models_Publisher -->
+<g id="edge2" class="edge">
+<title>api_models_Book-&gt;api_models_Publisher</title>
+<path fill="none" stroke="black" d="M128,-192.41C125.98,-188.92 124.01,-185.45 122.1,-182 117.22,-173.17 112.42,-163.75 107.87,-154.3"/>
+<ellipse fill="black" stroke="black" cx="130.21" cy="-196.18" rx="4" ry="4"/>
+<text text-anchor="middle" x="171.65" y="-174.8" font-family="Roboto" font-size="8.00"> publisher (publisher_booksxs)</text>
+</g>
+<!-- api_models_Book&#45;&gt;api_models_Author -->
+<g id="edge1" class="edge">
+<title>api_models_Book-&gt;api_models_Author</title>
+<path fill="none" stroke="black" d="M223.56,-191.65C226.34,-171.45 229.12,-151.34 231.54,-133.79"/>
+<ellipse fill="black" stroke="black" cx="222.98" cy="-195.86" rx="4" ry="4"/>
+<text text-anchor="middle" x="262.73" y="-174.8" font-family="Roboto" font-size="8.00"> author (author_books)</text>
+</g>
+<!-- api_models_Transaction -->
+<g id="node4" class="node">
+<title>api_models_Transaction</title>
+<polygon fill="white" stroke="none" points="311.78,-265.2 311.78,-357.2 460.63,-357.2 460.63,-265.2 311.78,-265.2"/>
+<polygon fill="#1b563f" stroke="none" points="312.78,-334.2 312.78,-356.2 459.63,-356.2 459.63,-334.2 312.78,-334.2"/>
+<text text-anchor="start" x="346.37" y="-343.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="354.37" y="-343.2" font-family="Roboto" font-weight="bold" font-size="10.00" fill="white">    Transaction    </text>
+<text text-anchor="start" x="314.78" y="-326" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="322.78" y="-326" font-family="Roboto" font-weight="bold" font-size="8.00">id</text>
+<text text-anchor="start" x="329.45" y="-326" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="387.2" y="-326" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="395.2" y="-326" font-family="Roboto" font-weight="bold" font-size="8.00">UUIDField</text>
+<text text-anchor="start" x="432.98" y="-326" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="314.78" y="-312.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="322.78" y="-312.4" font-family="Roboto" font-weight="bold" font-size="8.00">user</text>
+<text text-anchor="start" x="337.44" y="-312.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="387.2" y="-312.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="395.2" y="-312.4" font-family="Roboto" font-weight="bold" font-size="8.00">ForeignKey (id)</text>
+<text text-anchor="start" x="449.63" y="-312.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="314.78" y="-298.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="322.78" y="-298.8" font-family="Roboto" font-size="8.00">status</text>
+<text text-anchor="start" x="341" y="-298.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="387.2" y="-298.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="395.2" y="-298.8" font-family="Roboto" font-size="8.00">CharField</text>
+<text text-anchor="start" x="427.2" y="-298.8" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="314.78" y="-285.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="322.78" y="-285.2" font-family="Roboto" font-size="8.00" fill="#7b7b7b">transaction_date</text>
+<text text-anchor="start" x="375.2" y="-285.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="387.2" y="-285.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="395.2" y="-285.2" font-family="Roboto" font-size="8.00" fill="#7b7b7b">DateField</text>
+<text text-anchor="start" x="426.75" y="-285.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="314.78" y="-271.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="322.78" y="-271.6" font-family="Roboto" font-size="8.00" fill="#7b7b7b">updated_at</text>
+<text text-anchor="start" x="357.88" y="-271.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="387.2" y="-271.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="395.2" y="-271.6" font-family="Roboto" font-size="8.00" fill="#7b7b7b">DateTimeField</text>
+<text text-anchor="start" x="443.63" y="-271.6" font-family="Roboto" font-size="8.00">    </text>
+<polygon fill="none" stroke="black" points="311.78,-265.2 311.78,-357.2 460.63,-357.2 460.63,-265.2 311.78,-265.2"/>
+</g>
+<!-- django_contrib_auth_models_User -->
+<g id="node6" class="node">
+<title>django_contrib_auth_models_User</title>
+<polygon fill="white" stroke="none" points="366.88,-66 366.88,-88.4 405.53,-88.4 405.53,-66 366.88,-66"/>
+<polygon fill="#1b563f" stroke="none" points="366.88,-66 366.88,-88.4 405.53,-88.4 405.53,-66 366.88,-66"/>
+<text text-anchor="start" x="370.88" y="-74.6" font-family="Roboto" font-size="8.00">  </text>
+<text text-anchor="start" x="374.88" y="-74.6" font-family="Roboto" font-size="12.00" fill="white">User</text>
+<text text-anchor="start" x="397.53" y="-74.6" font-family="Roboto" font-size="8.00">  </text>
+</g>
+<!-- api_models_Transaction&#45;&gt;django_contrib_auth_models_User -->
+<g id="edge3" class="edge">
+<title>api_models_Transaction-&gt;django_contrib_auth_models_User</title>
+<path fill="none" stroke="black" d="M386.21,-252.5C386.21,-200.59 386.21,-127.65 386.21,-95.07"/>
+<ellipse fill="black" stroke="black" cx="386.21" cy="-256.78" rx="4" ry="4"/>
+<text text-anchor="middle" x="415.08" y="-174.8" font-family="Roboto" font-size="8.00"> user (transaction)</text>
+</g>
+<!-- api_models_TransactionItem -->
+<g id="node5" class="node">
+<title>api_models_TransactionItem</title>
+<polygon fill="white" stroke="none" points="223.43,-472 223.43,-550.4 368.98,-550.4 368.98,-472 223.43,-472"/>
+<polygon fill="#1b563f" stroke="none" points="224.43,-527.4 224.43,-549.4 367.98,-549.4 367.98,-527.4 224.43,-527.4"/>
+<text text-anchor="start" x="246.38" y="-536.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="254.38" y="-536.4" font-family="Roboto" font-weight="bold" font-size="10.00" fill="white">    TransactionItem    </text>
+<text text-anchor="start" x="226.43" y="-519.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="234.43" y="-519.2" font-family="Roboto" font-weight="bold" font-size="8.00">id</text>
+<text text-anchor="start" x="241.11" y="-519.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="285.1" y="-519.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="293.1" y="-519.2" font-family="Roboto" font-weight="bold" font-size="8.00">BigAutoField</text>
+<text text-anchor="start" x="338.88" y="-519.2" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="226.43" y="-505.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="234.43" y="-505.6" font-family="Roboto" font-weight="bold" font-size="8.00">book</text>
+<text text-anchor="start" x="251.33" y="-505.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="285.1" y="-505.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="293.1" y="-505.6" font-family="Roboto" font-weight="bold" font-size="8.00">ForeignKey (id)</text>
+<text text-anchor="start" x="347.53" y="-505.6" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="226.43" y="-492" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="234.43" y="-492" font-family="Roboto" font-weight="bold" font-size="8.00">transaction</text>
+<text text-anchor="start" x="273.1" y="-492" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="285.1" y="-492" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="293.1" y="-492" font-family="Roboto" font-weight="bold" font-size="8.00">ForeignKey (id)</text>
+<text text-anchor="start" x="347.53" y="-492" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="226.43" y="-478.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="234.43" y="-478.4" font-family="Roboto" font-size="8.00">quantity</text>
+<text text-anchor="start" x="260.65" y="-478.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="285.1" y="-478.4" font-family="Roboto" font-size="8.00">    </text>
+<text text-anchor="start" x="293.1" y="-478.4" font-family="Roboto" font-size="8.00">PositiveIntegerField</text>
+<text text-anchor="start" x="357.98" y="-478.4" font-family="Roboto" font-size="8.00">    </text>
+<polygon fill="none" stroke="black" points="223.43,-472 223.43,-550.4 368.98,-550.4 368.98,-472 223.43,-472"/>
+</g>
+<!-- api_models_TransactionItem&#45;&gt;api_models_Book -->
+<g id="edge5" class="edge">
+<title>api_models_TransactionItem-&gt;api_models_Book</title>
+<path fill="none" stroke="black" d="M273.16,-460.13C271.6,-456.7 270.05,-453.3 268.56,-450 264.46,-440.93 260.23,-431.52 255.99,-422.07"/>
+<ellipse fill="black" stroke="black" cx="274.94" cy="-464.03" rx="4" ry="4"/>
+<text text-anchor="middle" x="305.88" y="-442.8" font-family="Roboto" font-size="8.00"> book (transactionitem)</text>
+</g>
+<!-- api_models_TransactionItem&#45;&gt;api_models_Transaction -->
+<g id="edge4" class="edge">
+<title>api_models_TransactionItem-&gt;api_models_Transaction</title>
+<path fill="none" stroke="black" d="M336.91,-460.83C339.18,-457.25 341.3,-453.63 343.21,-450 357.86,-422.03 368.51,-388.21 375.54,-361.08"/>
+<ellipse fill="black" stroke="black" cx="334.57" cy="-464.33" rx="4" ry="4"/>
+<text text-anchor="middle" x="377.58" y="-442.8" font-family="Roboto" font-size="8.00"> transaction (items)</text>
+</g>
+</g>
+</svg>

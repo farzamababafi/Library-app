@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+*.sqlite3
+
+# Node
+node_modules/
+dist/
+.build/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# Docker
+*.env
+.env.*

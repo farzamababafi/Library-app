@@ -1,0 +1,32 @@
+.container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--background);
+  border-radius: var(--radius);
+  cursor: pointer;
+  padding: 2rem 1rem;
+  min-height: 40vh;
+  min-width: 300px;
+  & h1 {
+    font-size: 1.5rem;
+    margin: 1rem;
+  }
+}
+.imgContainer {
+  position: relative; /* required for fill */
+  width: 100%;
+  height: 12rem; /* set height explicitly */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius);
+  overflow: hidden; /* for rounded corners */
+  background: var(--secondery-background);
+}
+.imgContainer img {
+  background: var(--secondery-background);
+  border-radius: var(--radius);
+  border: none;
+}

@@ -1,0 +1,36 @@
+POST http://localhost:8000/api/token/ HTTP/1.1
+Content-Type: application/json
+
+{
+    "username": "farzam",
+    "password": "123"
+}
+###
+
+POST http://localhost:8000/api/token/refresh/ HTTP/1.1
+Content-Type: application/json
+
+{
+    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1MTM4NzQ1NSwiaWF0IjoxNzUxMzAxMDU1LCJqdGkiOiI3NWM0OTZiN2VkN2E0NTk3OGNhODMzNmJhMjhmNmYyNSIsInVzZXJfaWQiOjF9.SIYh-yY6lA0eX8IHCUC3MJcv59tY-gGlsucoDK8Wo4I"
+}
+
+###
+
+GET http://localhost:8000/api/authors/ HTTP/1.1
+
+###
+GET http://localhost:8000/api/books/ HTTP/1.1
+
+###
+GET http://localhost:8000/api/transactions/ HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUxMzA0MjU0LCJpYXQiOjE3NTEzMDA2NTQsImp0aSI6IjU2NGZkYmYwOTg3YTQ3MjY5NTRhZDI4ZDE4ZTVlYzNlIiwidXNlcl9pZCI6MX0.J8XPZAlrGBL9MbAbtKiFmk9-7J7bcjb8pndO6uYuEUQ
+
+###
+POST http://localhost:8000/api/authors/ HTTP/1.1
+Content-Type: application/json
+
+{
+  "first_name": "siamak",
+  "last_name": "alipur"
+}

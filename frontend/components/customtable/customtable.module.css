@@ -1,0 +1,8 @@
+.tableContainer {
+  box-sizing: border-box;
+  min-width: 300px;
+}
+.tablerow > * {
+  padding: 1rem 0;
+  cursor: pointer;
+}

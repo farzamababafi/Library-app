@@ -1,0 +1,13 @@
+.container {
+  width: 100%;
+  min-height: 85vh;
+  box-sizing: border-box;
+}
+.tableContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 1rem 3rem;
+}
