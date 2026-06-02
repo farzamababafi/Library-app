@@ -57,15 +57,15 @@ docker compose exec backend python manage.py seed_dummy_data --publishers 5 --au
 
 The `images/` folder contains screenshots of the live app interface. These examples show the actual layout and pages used by the frontend.
 
-- **Sign In screen**: [images/Screenshot 2026-06-02 at 4.20.24 PM.png](images/Screenshot%202026-06-02%20at%204.20.24%E2%80%AFPM.png)
-- **Books list**: [images/Screenshot 2026-06-02 at 4.18.00 PM.png](images/Screenshot%202026-06-02%20at%204.18.00%E2%80%AFPM.png)
-- **Book detail page**: [images/Screenshot 2026-06-02 at 4.20.04 PM.png](images/Screenshot%202026-06-02%20at%204.20.04%E2%80%AFPM.png)
-- **Authors list**: [images/Screenshot 2026-06-02 at 4.17.31 PM.png](images/Screenshot%202026-06-02%20at%204.17.31%E2%80%AFPM.png)
-- **Author detail page**: [images/Screenshot 2026-06-02 at 4.19.35 PM.png](images/Screenshot%202026-06-02%20at%204.19.35%E2%80%AFPM.png)
-- **Publishers list**: [images/Screenshot 2026-06-02 at 4.17.37 PM.png](images/Screenshot%202026-06-02%20at%204.17.37%E2%80%AFPM.png)
-- **Publisher detail page**: [images/Screenshot 2026-06-02 at 4.19.46 PM.png](images/Screenshot%202026-06-02%20at%204.19.46%E2%80%AFPM.png)
-- **Orders page**: [images/Screenshot 2026-06-02 at 4.18.36 PM.png](images/Screenshot%202026-06-02%20at%204.18.36%E2%80%AFPM.png)
-- **Cart page**: [images/Screenshot 2026-06-02 at 4.18.04 PM.png](images/Screenshot%202026-06-02%20at%204.18.04%E2%80%AFPM.png)
+- **Sign In screen**: ![images/Screenshot 2026-06-02 at 4.20.24 PM.png](images/Screenshot%202026-06-02%20at%204.20.24%E2%80%AFPM.png)
+- **Books list**: ![images/Screenshot 2026-06-02 at 4.18.00 PM.png](images/Screenshot%202026-06-02%20at%204.18.00%E2%80%AFPM.png)
+- **Book detail page**: ![images/Screenshot 2026-06-02 at 4.20.04 PM.png](images/Screenshot%202026-06-02%20at%204.20.04%E2%80%AFPM.png)
+- **Authors list**: ![images/Screenshot 2026-06-02 at 4.17.31 PM.png](images/Screenshot%202026-06-02%20at%204.17.31%E2%80%AFPM.png)
+- **Author detail page**: ![images/Screenshot 2026-06-02 at 4.19.35 PM.png](images/Screenshot%202026-06-02%20at%204.19.35%E2%80%AFPM.png)
+- **Publishers list**: ![images/Screenshot 2026-06-02 at 4.17.37 PM.png](images/Screenshot%202026-06-02%20at%204.17.37%E2%80%AFPM.png)
+- **Publisher detail page**: ![images/Screenshot 2026-06-02 at 4.19.46 PM.png](images/Screenshot%202026-06-02%20at%204.19.46%E2%80%AFPM.png)
+- **Orders page**: ![images/Screenshot 2026-06-02 at 4.18.36 PM.png](images/Screenshot%202026-06-02%20at%204.18.36%E2%80%AFPM.png)
+- **Cart page**: ![images/Screenshot 2026-06-02 at 4.18.04 PM.png](images/Screenshot%202026-06-02%20at%204.18.04%E2%80%AFPM.png)
 
 ## Notes
 
