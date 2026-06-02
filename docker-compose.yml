@@ -8,6 +8,7 @@ services:
       - "3000:3000"
     volumes:
       - ./frontend:/app
+      - frontend_node_modules:/app/node_modules
     command: "npm run dev"
     environment:
       - NODE_ENV=development
@@ -45,3 +46,4 @@ services:
 
 volumes:
   postgres_db:
+  frontend_node_modules:

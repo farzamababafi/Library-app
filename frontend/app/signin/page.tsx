@@ -65,7 +65,7 @@ const Page: NextPage = ({}) => {
               <Button
                 onClick={() =>
                   setPasswordType((prev) =>
-                    prev === "password" ? "text" : "password"
+                    prev === "password" ? "text" : "password",
                   )
                 }
                 type="button"
@@ -81,7 +81,7 @@ const Page: NextPage = ({}) => {
             )}
           </div>
           <Button disabled={isSubmitting} className={styles.btn} type="submit">
-            Sing In
+            Sign In
           </Button>
           <div className={styles.footer}>
             <p>Forget password?</p>

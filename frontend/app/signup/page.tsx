@@ -21,7 +21,7 @@ const signUpSchema = z
       .min(8, "Password must be at least 8 characters")
       .regex(
         /^(?=.*[A-Za-z])(?=.*\d).+$/,
-        "Must include at least one letter and one number"
+        "Must include at least one letter and one number",
       ),
     confirmPassword: z.string(),
   })
@@ -100,7 +100,7 @@ const Page: NextPage = ({}) => {
               <Button
                 onClick={() =>
                   setPasswordType((prev) =>
-                    prev === "password" ? "text" : "password"
+                    prev === "password" ? "text" : "password",
                   )
                 }
                 type="button"
@@ -130,7 +130,7 @@ const Page: NextPage = ({}) => {
             )}
           </div>
           <Button disabled={isSubmitting} className={styles.btn} type="submit">
-            Sing Up
+            Sign Up
           </Button>
           <div className={styles.footer}>
             <p>Already have an account?</p>
